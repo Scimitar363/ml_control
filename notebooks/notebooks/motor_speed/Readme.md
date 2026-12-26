@@ -15,6 +15,7 @@ A simulated first-order DC motor (gain 150, time constant 0.9 s) with added nois
 | curve_fit | 7.91 |
 | Neural network | 8.53 |
 
+
 ![Comparison plot](comparison.png)
 
 ## Conclusion
